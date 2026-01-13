@@ -1,0 +1,8 @@
+{
+  "name": "LumiPro Smart Cam",
+  "description": "Professional smart fill-light camera for creators. Features AI scene analysis, pro-grade manual controls, and simulated ring-light technology.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
